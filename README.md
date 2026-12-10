@@ -4,11 +4,11 @@
 
 Impact Run is an academic 3D obstacle-course prototype developed for an Advanced Animation exam. It combines interactive gameplay, character physics, animation integration, and a cinematic victory sequence.
 
-## Overview
+## Gameplay & Cinematic Showcase
 
-Players navigate an obstacle course while avoiding dangerous red obstacles. Colliding with a hazard triggers a ragdoll death sequence, followed by an automatic respawn after approximately three seconds.
+[![Watch Impact Run Gameplay](https://img.youtube.com/vi/Tjxgp9OA-K8/maxresdefault.jpg)](https://youtu.be/Tjxgp9OA-K8)
 
-Completing the course activates a cinematic ending featuring camera work and character celebration animations.
+Watch the gameplay demonstration featuring obstacle-course mechanics, ragdoll physics, automatic respawn and the cinematic victory sequence.
 
 ## Features
 
